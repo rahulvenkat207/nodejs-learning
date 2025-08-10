@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+      "sourceMap": true,
+      "outDir" : true,
+      "strict" : true,
+      "lib" : ["esnext"],
+      "esModuleInterop" : true
+    }
+}
